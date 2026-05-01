@@ -1,0 +1,18 @@
+{
+  "name": "poweremail-dispatcher",
+  "version": "0.1.0",
+  "description": "Standalone multi-tenant dispatcher for PowerEmail",
+  "main": "src/cli.js",
+  "type": "commonjs",
+  "scripts": {
+    "start:scheduler": "node src/cli.js scheduler",
+    "start:launcher": "node src/cli.js launcher",
+    "start:monitor": "node src/cli.js monitor",
+    "start:bridge": "node src/bridge-server.js",
+    "start:all": "node src/cli.js all",
+    "check": "node src/cli.js check-config"
+  },
+  "dependencies": {
+    "pg": "^8.0.0"
+  }
+}
